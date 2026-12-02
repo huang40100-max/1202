@@ -1,0 +1,1 @@
+import * as React from 'react';import {twMerge} from 'tailwind-merge';export const Card=React.forwardRef(({className,...props},ref)=><div ref={ref} className={twMerge('rounded-2xl border border-border bg-card p-5 shadow-sm',className)} {...props}/>);

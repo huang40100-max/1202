@@ -1,0 +1,1 @@
+import * as React from 'react';import {twMerge} from 'tailwind-merge';export const Input=React.forwardRef(({className,...props},ref)=><input ref={ref} className={twMerge('min-w-0 rounded-lg border border-border bg-background px-3 py-2 text-sm w-full',className)} {...props}/>);
